@@ -1,5 +1,3 @@
-# password_strength_checker
-Console password strength checker in Python
 # Password Strength Checker
 
 A small Python program that checks how strong a password is. I made it while learning Python and regex for my cybersecurity journey.
